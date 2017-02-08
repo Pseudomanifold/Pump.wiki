@@ -3,3 +3,5 @@ Welcome to the `Pump` wiki! `Pump` is a generic data flow program. As `Pump` is 
 # Getting started
 
 * [Your first workflow](Your-first-workflow)
+* [Your own workflow](Your-own-worflow)
+* [Using harnesses](Using-harnesses)
