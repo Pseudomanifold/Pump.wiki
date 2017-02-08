@@ -1,0 +1,1 @@
+In case you do not want to modify an existing program or in case you *cannot* do so, for example because you lack the source, the `harness` utility may be used to integrate it into a `Pump` workflow nonetheless.
